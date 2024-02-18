@@ -1,5 +1,4 @@
 # Meeting Minutes - February 9th, 2024
-
 **Attendees** - Jordan, Tim, Najib, Rory, Mitchell
 
 ## Sprint 1 Check-Ins
