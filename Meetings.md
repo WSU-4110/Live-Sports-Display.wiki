@@ -2,8 +2,7 @@
 ## February 9th, 2024
 **Attendees** - Jordan, Tim, Najib, Rory, Mitchell
 
-#Sprints
-
+# Sprints
 ## Sprint 1 Check-Ins
 
 **OCR**
@@ -22,7 +21,7 @@
 - All individual branches have been created.
 - Code reviews will be conducted during future meetings.
 
-### Individual Stories for Assignment 3
+** Individual Stories for Assignment 3 **
 
 - **Use Cases for the System**
   - Must be collaboratively developed.
