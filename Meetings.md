@@ -5,6 +5,9 @@
 ## February 16th, 2024
 **Attendees** - Jordan, Tim, Najib, Rory, Mitchell
 
+## February 23rd, 2024
+**Attendees** - Jordan, Tim, Najib, Rory, Mitchell
+
 
 ***
 
@@ -59,4 +62,39 @@
 **Django Workshop**
 - Jordan had shown us how to work Django and what we needed to do for it to work on our own computers. 
 - Installing a virtual machine to run Django is necessary.
+
+
+
+## Sprint 2 Check-Ins
+
+**Discussion for sprint 1**
+
+**Code Review**
+- Code review is in the process as each member has to look over slides on it.
+- Members need to watch videos on pull requests and merge properly without deletion.
+- Jordan will be finding videos on how to collaborate better to clean up with the branches.
+- Must review in each branches and make sure their up to date.
+
+**Wiki Page Clean-Up**
+- We must start working on cleaning up the wiki page and not get behind and fix the readme.md.
+
+**Can everyone run the website locally?**
+- Jordan and Tim have ran the website locally and are working it.
+- Rory has it up but not running at the moment.
+- Ayman, Mitchell, and Najib do not have it set up yet.
+
+**Hardware**
+- Tim will keep working on formatting the string names within the matrix so it will be ready for when OCR is ready. 
+- Display cases need to be fully functional and set up.
+- Raspberry pi’s will be set up within the web server and to determine what display the user wants to connect to. 
+- Working on the live string that is sent from the API.
+
+**OCR**
+- OCR will try to implement a file conversion so it will be able to use any type of file.
+- Team will focus on editing current code and figuring out how to format the string with the best way to send it to the API
+
+**API**
+- Need to be able to get strings to the OCR to API to web server, and finally to the hardware.
+- The API team will need to make a page for all the other related statistics in the future.
+- Web Server will need to have a selection within the API page to select specific players to display stats.
 
