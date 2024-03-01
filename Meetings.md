@@ -108,8 +108,8 @@
 - We want the other test images working as intended. 
 - Manual input for player is needed to be implemented.
 
-**Hardware** 
-– Hardware cases about to be done.
+**Hardware**
+- Hardware cases about to be done.
 - Need to work on networking. 
 
 **API**
