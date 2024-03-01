@@ -70,7 +70,7 @@
 
 ## Sprint 2 Check-Ins
 
-**Discussion for sprint 1**
+**Discussion for sprint 2**
 
 **Code Review**
 - Code review is in the process as each member has to look over slides on it.
@@ -101,5 +101,26 @@
 - The API team will need to make a page for all the other related statistics in the future.
 - Web Server will need to have a selection within the API page to select specific players to display stats.
 
-### Sprint 2 Soft Check-in
+## Sprint 2 Soft Check-in
 
+**OCR**
+- Sprint 2 is going good, focusing on file types to be processed. 
+- We want the other test images working as intended. 
+- Manual input for player is needed to be implemented.
+
+**Hardware** 
+– Hardware cases about to be done.
+- Need to work on networking. 
+
+**API**
+- Time issues for making calls during game, may need to use the other API.
+- Mitchell changing to NFR1, manual input of players and teams for API calls.
+- Discussed how the json is doing to be formatted for class.
+
+**Web Server**
+- New html doc to be made with javascript to select players or teams to display. 
+- Research to be done over next two days about hosting with the internet.
+
+**GitHub**
+
+- Learning Git more is needed.
