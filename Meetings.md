@@ -8,6 +8,9 @@
 ## February 23rd, 2024
 **Attendees** - Jordan, Tim, Najib, Rory, Mitchell
 
+## February 29rd, 2024
+**Attendees** - Jordan, Tim, Najib, Rory, Mitchell, Ayman
+
 
 ***
 
@@ -97,4 +100,6 @@
 - Need to be able to get strings to the OCR to API to web server, and finally to the hardware.
 - The API team will need to make a page for all the other related statistics in the future.
 - Web Server will need to have a selection within the API page to select specific players to display stats.
+
+### Sprint 2 Soft Check-in
 
