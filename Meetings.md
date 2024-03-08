@@ -11,6 +11,9 @@
 ## February 29rd, 2024
 **Attendees** - Jordan, Tim, Najib, Rory, Mitchell, Ayman
 
+## March 7th, 2024
+**Attendees** - Jordan, Tim, Najib, Mitchell, Ayman
+
 
 ***
 
@@ -124,3 +127,14 @@
 **GitHub**
 
 - Learning Git more is needed.
+
+
+# General Meetings
+
+## March 7th, 2024 ##
+
+- Need all requirements done by the end of spring break.
+- Need the web server to be fully functional. 
+- Trying to figure out the best way to use SSH with raspberry pi.
+- Need to make sure the names and stats will be called.
+- Need to figure out if it would be best to send the API calls as an object or string.
