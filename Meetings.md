@@ -14,6 +14,8 @@
 ## March 7th, 2024
 **Attendees** - Jordan, Tim, Najib, Mitchell, Ayman
 
+## March 29th, 2024
+**Attendees** - Jordan, Tim, Najib, Rory, Ayman
 
 ***
 
@@ -127,6 +129,28 @@
 **GitHub**
 
 - Learning Git more is needed.
+
+## Sprint 3 Review
+
+**Get hardware more sorted out for deployment** 
+
+**API and OCR team will focus on the website mainly now**
+
+**Website Needs**
+- How to video or steps
+- Documentation and display versions
+- Contact us page
+
+**Game schedule page - Rory and Mitchell**
+
+**Navigation and roster page - Ayman and Najib**
+
+**Home page - Jordan and Tim**
+
+**Heroku explanation**
+
+
+
 
 
 # General Meetings
