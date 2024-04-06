@@ -17,6 +17,9 @@
 ## March 29th, 2024
 **Attendees** - Jordan, Tim, Najib, Rory, Ayman
 
+## April 5th, 2024
+**Attendees** - Jordan, Tim, Rory, Ayman, Mitchell
+
 ***
 
 
@@ -150,7 +153,32 @@
 **Heroku explanation**
 
 
+## Sprint 3 Check-Up
 
+**Code Review**
+- Went over it briefly for assignment due and to get everyone up to date on how to do it.
+
+**Homepage**
+- Homepage has been updated by Jordan and is now more sleek.
+
+**Result and Upload Page**
+- Najib and Ayman will be focused on setting this up fully and working with any png file with names.
+- Implement Najib’s code into website/merge your codes.
+
+**Navigation Bar**
+- Navigation bar fix for all html document.
+
+**Stats Page**
+-Will be implementing Rory’s code into Jordan’s display.
+- Is the page calling too many api calls?
+
+**SSH Implementation**
+- Will be using pytunnel to get a proper SSH.
+- No longer have to celery or Redis for asynchronous tasks, as there were problems with SSH. 
+
+**Closing Remarks**
+- Overall going well, the project is coming together well.
+- Keep up with the GitHub collaboration. 
 
 
 # General Meetings
