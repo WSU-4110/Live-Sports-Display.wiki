@@ -54,6 +54,14 @@
   - **Jordan** - FR7 Hardware Networking Function General
   - **Ayman** - FR8 Inform user on image upload requirements
 
+
+
+
+***
+
+
+
+
 ## Sprint 1 Hard Check-Ins
 
 **OCR**
@@ -73,6 +81,12 @@
 **Django Workshop**
 - Jordan had shown us how to work Django and what we needed to do for it to work on our own computers. 
 - Installing a virtual machine to run Django is necessary.
+
+
+
+
+***
+
 
 
 
@@ -108,6 +122,12 @@
 - Need to be able to get strings to the OCR to API to web server, and finally to the hardware.
 - The API team will need to make a page for all the other related statistics in the future.
 - Web Server will need to have a selection within the API page to select specific players to display stats.
+
+
+
+***
+
+
 
 ## Sprint 2 Soft Check-in
 
@@ -153,6 +173,11 @@
 **Heroku explanation**
 
 
+
+***
+
+
+
 ## Sprint 3 Check-Up
 
 **Code Review**
@@ -179,6 +204,49 @@
 **Closing Remarks**
 - Overall going well, the project is coming together well.
 - Keep up with the GitHub collaboration. 
+
+
+
+***
+
+
+## Sprint 3 Review
+
+**Final things that need to be done**
+- Things on websites that need to be changed comment about it.
+- Case has been finished.
+- Small things need to be touched up with source code for Jordan’s hardware.
+- Need to add homepage pictures for finished display.
+- Navigation needs to be fixed for responsiveness.
+- Repository needs to be cleaned up.
+
+**Stats Page**
+- Do not have opacity throughout the page at all.
+- Use Containers throughout the style.
+- Need to have all things for not playing to be padded into the middle of the page.
+- Make the league standings and game schedule two buttons on one line under the typed input.
+- Make the game schedule to be in 12 hour format and add EST.
+- Add input validation for stats.
+
+**Upload Roster Page**
+- Need to look at text parsing to determine any errors on why some names aren’t picked up.
+- Navigation bar needs to be fixed and routed properly.
+- Fix up formatting and styling for the page mainly.
+- Change button wording to be more precise.
+
+**GitHub**
+- Add more in for the technology stack, and create a how to instead of the home page for the wiki.
+
+**Presentation**
+- Finish the final presentation documentation and fix any issues that may have issues with it.
+- Video of the stats working on both website and hardware
+- Jordan will do the overview of the project and explanation of how the overall project worked out
+- Mitchell and Rory will explain the meeting minutes.
+- Jordan and Tim will still SSH into the displays and show it working directly with the website and code.
+- Ayman and Najib will go over their OCR code and will explain their process.
+
+
+***
 
 
 # General Meetings
