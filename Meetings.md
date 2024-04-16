@@ -1,4 +1,13 @@
 # Meeting Minutes
+## January 26th, 2024
+**Attendees** - Jordan, Tim, Najib, Rory, Mitchell, Ayman
+
+## January 19th, 2024
+**Attendees** - Jordan, Tim, Najib, Rory, Mitchell
+
+## February 2nd, 2024
+**Attendees** - Jordan, Tim, Najib, Rory, Mitchell, Ayman
+
 ## February 9th, 2024
 **Attendees** - Jordan, Tim, Najib, Rory, Mitchell
 
@@ -19,8 +28,6 @@
 
 ## April 5th, 2024
 **Attendees** - Jordan, Tim, Rory, Ayman, Mitchell
-
-***
 
 
 # Sprints
@@ -56,12 +63,6 @@
 
 
 
-
-***
-
-
-
-
 ## Sprint 1 Hard Check-Ins
 
 **OCR**
@@ -82,10 +83,6 @@
 - Jordan had shown us how to work Django and what we needed to do for it to work on our own computers. 
 - Installing a virtual machine to run Django is necessary.
 
-
-
-
-***
 
 
 
@@ -116,17 +113,12 @@
 
 **OCR**
 - OCR will try to implement a file conversion so it will be able to use any type of file.
-- Team will focus on editing current code and figuring out how to format the string with the best way to send it to the API
+- Team will focus on editing current code and figuring out how to format the string with the best way to send it to the API.
 
 **API**
 - Need to be able to get strings to the OCR to API to web server, and finally to the hardware.
 - The API team will need to make a page for all the other related statistics in the future.
 - Web Server will need to have a selection within the API page to select specific players to display stats.
-
-
-
-***
-
 
 
 ## Sprint 2 Soft Check-in
@@ -160,9 +152,9 @@
 **API and OCR team will focus on the website mainly now**
 
 **Website Needs**
-- How to video or steps
-- Documentation and display versions
-- Contact us page
+- How to video or steps.
+- Documentation and display versions.
+- Contact us page.
 
 **Game schedule page - Rory and Mitchell**
 
@@ -239,8 +231,8 @@
 
 **Presentation**
 - Finish the final presentation documentation and fix any issues that may have issues with it.
-- Video of the stats working on both website and hardware
-- Jordan will do the overview of the project and explanation of how the overall project worked out
+- Video of the stats working on both website and hardware.
+- Jordan will do the overview of the project and explanation of how the overall project worked out.
 - Mitchell and Rory will explain the meeting minutes.
 - Jordan and Tim will still SSH into the displays and show it working directly with the website and code.
 - Ayman and Najib will go over their OCR code and will explain their process.
@@ -250,6 +242,90 @@
 
 
 # General Meetings
+
+## January 19th, 2024 ##
+
+**Team Overview**
+- Hardware Team
+  - Discussed purchasing options.
+
+- API Team
+  - Explored potential for integrating football and basketball APIs into the chat.
+  - Noted that football API incurs charges at a point.
+  - Expressed willingness to invest in quality APIs
+  - Suggested tracking game times to minimize unnecessary API calls during off game hours.
+
+- Webserver Team
+  - Discussed the possibility of using Django for the use of webserver.
+
+- OCR Team
+  - Investigated a website for OCR capabilities.
+  - Conducted tests with capture2text.
+  - Determined that it's free and might require webserver integration.
+
+**General Team Meeting**
+- Discussed project timeline.
+- Aim to complete the project by spring break, followed by a debugging phase.
+- Emphasized the importance of early completion to allocate more time for other classes.
+
+**Presentation Planning**
+- Assigned roles for the upcoming presentation.
+- Each member is required to prepare a slide as part of presentation.
+- Members are encouraged to add a research slide.
+
+
+## January 26th, 2024 ##
+
+**Stakeholders & Features**
+- Clients:
+  - WiFi Connectivity.
+  - Connection to webserver.
+  - LED display functionality.
+  - Power to the system.
+  - Working API for live data.
+  - Error handling.
+  - Image upload requirements info
+  - Processor connection selections.
+  - Manual data input.
+  - OCR data read back & confirmation.
+  - Game selection for player override. 
+
+- Providers:
+  - Power and WiFi connectivity.
+
+- General Requirements:
+  - Image preprocessing
+  - Formatting words on display.
+  - Hardware networking function.
+  - Case for hardware
+  - Special animations.
+  - Live string formatting.
+  - Hardware environment.
+  - Identifying hardware IP address.
+  - Game checker.
+  - OCR parsing roster database.
+
+**Research Roles**
+- API: Still testing, I/O requirements, number of calls, latency.
+- OCR: Testing preprocessing requirements, postprocessing ideas, priority.
+- Webserver(Django): Learned about configuring Django and running code on server, priority.
+- Hardware: Display and bonnet coming soon, priority, boot RPI's, configure, research best OS, power supply research.
+
+**Git Responsibilities**
+- Established team Git.
+- SRS forms upload.
+
+## February 2nd, 2024 ##
+**Group Research Review**
+- API: Using free trial to integrate API within python.
+- OCR: Develop OCR capabilities in python.
+- Hardware: Progress nearly complete, focusing on LED display functionality. 
+
+**Goals for sprint 1**
+- API: Develop functionality to accept array of player last names and respond corresponding data from API using python.
+- OCR: Implement OCR functionality in python to extract player names from images.
+- Webserver: Aim to finalize the tutorial within this month.
+- Hardware: Achieve display of words on hardware setup.
 
 ## March 7th, 2024 ##
 
