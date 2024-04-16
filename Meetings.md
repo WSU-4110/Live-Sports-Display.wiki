@@ -145,7 +145,7 @@
 
 - Learning Git more is needed.
 
-## Sprint 3 Review
+## Sprint 2 Review
 
 **Get hardware more sorted out for deployment** 
 
