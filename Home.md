@@ -14,5 +14,7 @@ With the surge of fantasy sports and sports betting, Live Sports Display allows 
 ## Technology Stack
 * Python
 * Django
+* Heroku
 * Tesseract
 * Raspberry Pi
+* Pi Tunnel
