@@ -23,3 +23,4 @@ With the surge of fantasy sports and sports betting, Live Sports Display allows 
 * Raspberry Pi
 * Pi Tunnel
 * SSH
+* Adafruit Technologies
